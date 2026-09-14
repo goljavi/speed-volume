@@ -1,4 +1,4 @@
-package com.example.speedvolume
+package com.stancat.speedvolume
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -25,7 +25,7 @@ import androidx.core.app.NotificationCompat
 class VolumeService : Service(), LocationListener {
 
     companion object {
-        const val ACTION_SPEED_UPDATE = "com.example.speedvolume.SPEED_UPDATE"
+        const val ACTION_SPEED_UPDATE = "com.stancat.speedvolume.SPEED_UPDATE"
         const val EXTRA_SPEED = "extra_speed"
         const val EXTRA_VOLUME_RATIO = "extra_volume_ratio"
         var isServiceRunning = false

@@ -8,14 +8,14 @@ plugins {
 }
 
 android {
-    namespace = "com.example.speedvolume"
+    namespace = "com.stancat.speedvolume"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.speedvolume"
+        applicationId = "com.stancat.speedvolume"
         minSdk = 26
-        targetSdk = 34
-        versionCode = 1
+        targetSdk = 36
+        versionCode = 2
         versionName = "1.0"
         multiDexEnabled = true
     }

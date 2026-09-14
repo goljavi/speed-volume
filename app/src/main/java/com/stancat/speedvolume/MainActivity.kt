@@ -1,4 +1,4 @@
-package com.example.speedvolume
+package com.stancat.speedvolume
 
 import android.Manifest
 import android.content.BroadcastReceiver
